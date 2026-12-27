@@ -1,0 +1,686 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #fff8e9;
+    color: #57351e;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: 0.25s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.08);
+}
+
+.hidden { display: none !important; }
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    padding: 16px 6%;
+    background: linear-gradient(90deg, #8d310e, #b64a15);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    box-shadow: 0 3px 12px #0002;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.nav-links button {
+    background: transparent;
+    color: white;
+    padding: 9px 13px;
+    border-radius: 20px;
+}
+
+.nav-links button:hover {
+    background: #ffffff30;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 480px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 90px 20px 55px;
+    color: white;
+    background:
+        linear-gradient(90deg, #8b3009bb, #d76a16aa),
+        url("https://anchusilks.com/cdn/shop/files/a-vibrant-sankranthi-festival-wallpaper-with-bright-colours-a-traditional-south-indian-village-scene-featuring-colorful-rangoli-muggulu-with-flowers-sugarcane-stalks-tied-together-dec.png?v=1767794832&width=1200")
+        center 45% / cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, #a53b0a66, transparent, #ffbd3940);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 70px);
+    font-weight: 800;
+    text-shadow: 2px 4px 5px #71300088;
+}
+
+.hero h2 {
+    font-size: clamp(17px, 3vw, 25px);
+    margin: 12px 0;
+}
+
+.hero p { margin: 12px 0; }
+
+.eyebrow {
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.sun-decoration {
+    position: absolute;
+    right: 9%;
+    top: 20px;
+    font-size: 100px;
+    opacity: 0.3;
+    animation: rotateSun 18s linear infinite;
+}
+
+.hero-decoration {
+    position: relative;
+    z-index: 2;
+    font-size: 38px;
+    margin-top: 28px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.primary-btn {
+    background: #a83e10;
+    color: white;
+    padding: 13px 27px;
+    border-radius: 30px;
+    font-weight: 700;
+    margin-top: 17px;
+}
+
+.primary-btn:hover { background: #7d2c0a; }
+
+@keyframes rotateSun {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes float {
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* COMMON SECTIONS */
+
+main {
+    max-width: 1150px;
+    padding: 25px 20px;
+    margin: auto;
+}
+
+.page-section {
+    padding: 35px 0;
+    min-height: 430px;
+    animation: appear 0.4s ease;
+}
+
+.section-heading {
+    text-align: center;
+    margin: 15px 0 35px;
+}
+
+.section-heading span,
+.game-heading span {
+    color: #d66a16;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: clamp(25px, 4vw, 36px);
+    color: #a84113;
+    margin: 9px 0;
+}
+
+.section-heading p { color: #806b58; }
+
+/* HOMEPAGE FEATURE IMAGE */
+
+.feature-banner {
+    position: relative;
+    overflow: hidden;
+    border-radius: 23px;
+    height: 330px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 22px #9b541433;
+}
+
+.feature-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s;
+}
+
+.feature-banner:hover img { transform: scale(1.05); }
+
+.feature-caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 35px 20px 25px;
+    color: white;
+    background: linear-gradient(transparent, #451a08d9);
+}
+
+.feature-caption h2 { font-size: clamp(20px, 4vw, 30px); }
+.feature-caption p { margin-top: 8px; }
+
+/* HOME CARDS */
+
+.welcome-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+}
+
+.welcome-card {
+    text-align: center;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 5px 15px #9b54141c;
+    transition: 0.3s;
+}
+
+.welcome-photo {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    display: block;
+}
+
+.welcome-card h3 {
+    color: #b34a14;
+    margin: 15px 8px 7px;
+}
+
+.welcome-card p {
+    font-size: 13px;
+    padding: 0 10px;
+}
+
+.welcome-card:hover,
+.game-card:hover,
+.tradition-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 22px #9b54142c;
+}
+
+.welcome-banner {
+    margin-top: 35px;
+    padding: 35px 20px;
+    background: linear-gradient(120deg, #ffe0a2, #ffd07c);
+    border-radius: 22px;
+    text-align: center;
+}
+
+/* GAMES */
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.game-card {
+    overflow: hidden;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px #9b54141c;
+    transition: 0.3s;
+}
+
+.card-art {
+    width: 100%;
+    height: 220px;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.game-card:hover .card-art { transform: scale(1.04); }
+
+.card-content { padding: 20px; }
+
+.game-tag {
+    font-size: 11px;
+    color: #dc741c;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.card-content h3 {
+    color: #9e4216;
+    margin: 8px 0;
+}
+
+.card-content p {
+    color: #786958;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.card-content button,
+.result-panel button,
+.greeting-card button {
+    background: #e67c20;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 25px;
+    font-weight: 700;
+}
+
+/* PROGRESS */
+
+.progress-panel {
+    text-align: center;
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 35px;
+    box-shadow: 0 5px 15px #0001;
+}
+
+.progress-panel h3 {
+    margin: 10px;
+    color: #ad4917;
+}
+
+.progress-track {
+    height: 13px;
+    background: #f1e4d3;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 18px auto;
+    max-width: 600px;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, #f08a20, #4ca86a);
+    border-radius: 20px;
+    transition: width 0.5s;
+}
+
+#champion {
+    color: #e28b00;
+    font-weight: 700;
+}
+
+/* GAME SCREEN */
+
+.back-btn {
+    padding: 10px 17px;
+    background: #f4dfc4;
+    color: #914017;
+    border-radius: 22px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.game-heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.game-heading h2 {
+    font-size: 30px;
+    color: #a94314;
+    margin: 7px;
+}
+
+.player-input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+
+.player-input input {
+    padding: 10px 15px;
+    border: 2px solid #edc28f;
+    border-radius: 20px;
+    font: inherit;
+    width: 190px;
+    outline: none;
+}
+
+.score-board {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    flex-wrap: wrap;
+    background: white;
+    border-radius: 15px;
+    padding: 16px;
+    box-shadow: 0 4px 12px #0001;
+}
+
+.score-board div { color: #9a4b1c; }
+
+.score-board strong {
+    display: block;
+    font-size: 21px;
+    color: #25885c;
+}
+
+#gameCanvas {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto;
+    background: #a6e9ff;
+    border: 5px solid #e67c20;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px #0002;
+    touch-action: none;
+}
+
+.game-hint {
+    text-align: center;
+    color: #846a4d;
+    font-size: 13px;
+}
+
+.game-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 18px;
+}
+
+.game-controls button {
+    padding: 11px 18px;
+    border-radius: 25px;
+    background: #e67c20;
+    color: white;
+    font-weight: 700;
+}
+
+#message {
+    text-align: center;
+    color: #328451;
+    margin: 20px 0;
+}
+
+.result-panel {
+    text-align: center;
+    background: #fff0d4;
+    padding: 25px;
+    border-radius: 18px;
+    margin: 20px auto;
+}
+
+/* LEADERBOARD */
+
+.leaderboard-box {
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 5px 18px #0001;
+    overflow-x: auto;
+}
+
+.leaderboard-header,
+.leader-row {
+    display: grid;
+    grid-template-columns: 0.7fr 1.5fr 1.4fr 0.8fr;
+    gap: 10px;
+    padding: 14px 8px;
+    min-width: 400px;
+    align-items: center;
+}
+
+.leaderboard-header {
+    color: #a34517;
+    font-weight: 800;
+    border-bottom: 2px solid #f2d8b7;
+}
+
+.leader-row {
+    border-bottom: 1px solid #f3e9de;
+    font-size: 14px;
+}
+
+.leader-row:nth-child(even) { background: #fffaf2; }
+
+.leader-row:first-child {
+    color: #bb7812;
+    font-weight: 700;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 30px 10px;
+    color: #826f5c;
+}
+
+/* FESTIVAL INFORMATION */
+
+.festival-intro {
+    text-align: center;
+    background: linear-gradient(135deg, #fff0ca, #ffe0a0);
+    border-radius: 22px;
+    padding: 25px;
+}
+
+.festival-main-image {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin: 0 auto 20px;
+    box-shadow: 0 5px 18px #9b541433;
+}
+
+.festival-intro h2 {
+    color: #a94713;
+    margin: 12px;
+}
+
+.festival-intro p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+}
+
+.traditions-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+    margin: 30px 0;
+}
+
+.tradition-card {
+    background: white;
+    text-align: center;
+    padding: 23px 14px;
+    border-radius: 18px;
+    box-shadow: 0 4px 14px #0001;
+    transition: 0.3s;
+}
+
+.tradition-icon { font-size: 45px; }
+
+.tradition-card h3 {
+    color: #b74d16;
+    margin: 12px;
+}
+
+.tradition-card p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* PHOTO GALLERY */
+
+.photo-gallery {
+    margin: 35px 0;
+    text-align: center;
+}
+
+.photo-gallery h2 {
+    color: #a84113;
+    margin-bottom: 20px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 17px;
+    box-shadow: 0 5px 14px #0002;
+    transition: 0.3s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.035);
+}
+
+/* GREETING */
+
+.greeting-card {
+    text-align: center;
+    padding: 45px 15px;
+    background:
+        linear-gradient(120deg, #ed8a2bdd, #ffca66dd),
+        url("https://imgc.ap7am.com/bimg/cr-20251116_9483f316f5852079.png")
+        center / cover;
+    color: white;
+    border-radius: 22px;
+}
+
+.greeting-card h2 { margin-bottom: 15px; }
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 35px 15px;
+    background: #92380f;
+    color: white;
+}
+
+.footer-icon {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+footer p { margin: 8px; }
+
+.copyright {
+    font-size: 12px;
+    opacity: 0.8;
+    margin-top: 20px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .navbar { justify-content: center; }
+
+    .nav-links { justify-content: center; }
+
+    .welcome-grid,
+    .traditions-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .games-grid { grid-template-columns: 1fr; }
+
+    .hero { padding: 65px 15px; }
+
+    .sun-decoration { font-size: 55px; }
+
+    .score-board { font-size: 13px; }
+
+    .score-board strong { font-size: 17px; }
+
+    .feature-banner { height: 260px; }
+
+    .gallery-grid { grid-template-columns: 1fr 1fr; }
+
+    .gallery-grid img { height: 170px; }
+
+    .festival-main-image { height: 230px; }
+}
+
+@media (max-width: 380px) {
+    .welcome-grid,
+    .traditions-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links button {
+        padding: 7px 9px;
+        font-size: 12px;
+    }
+}

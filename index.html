@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sankranti Utsavam | Festival Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">🌞 Sankranti Utsavam</div>
+    <div class="nav-links">
+        <button onclick="showSection('home')">Home</button>
+        <button onclick="showSection('games')">Games</button>
+        <button onclick="showSection('leaderboard')">Leaderboard</button>
+        <button onclick="showSection('festival')">Festival</button>
+    </div>
+</nav>
+
+<header class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="sun-decoration">☀️</div>
+    <div class="hero-content">
+        <p class="eyebrow">🌾 THE FESTIVAL OF HARVEST 🌾</p>
+        <h1>Happy Sankranti!</h1>
+        <h2>Celebrate Happiness, Tradition & Togetherness</h2>
+        <p>Fly kites, collect rewards and enjoy four exciting festival adventures!</p>
+        <button class="primary-btn" onclick="showSection('games')">
+            Explore Games 🎮
+        </button>
+    </div>
+    <div class="hero-decoration">🪁 🎋 🍚 🐂</div>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="home" class="page-section">
+    <div class="section-heading">
+        <span>🌼 WELCOME</span>
+        <h2>Celebrate the Spirit of Sankranti</h2>
+        <p>Enjoy the colours, culture and excitement of our beautiful festival.</p>
+    </div>
+
+    <div class="feature-banner">
+        <img
+            src="https://anchusilks.com/cdn/shop/files/a-vibrant-sankranthi-festival-wallpaper-with-bright-colours-a-traditional-south-indian-village-scene-featuring-colorful-rangoli-muggulu-with-flowers-sugarcane-stalks-tied-together-dec.png?v=1767794832&width=1200"
+            alt="Traditional Sankranti village celebration">
+        <div class="feature-caption">
+            <h2>🌾 Celebrate the Harvest Festival</h2>
+            <p>Traditions, colours, happiness and togetherness!</p>
+        </div>
+    </div>
+
+    <div class="welcome-grid">
+        <div class="welcome-card">
+            <img class="welcome-photo"
+                 src="https://images.onlymyhealth.com/tamil/2024/01/Pongal-Rangoli-Design-2024-1024x1024.jpg"
+                 alt="Sankranti rangoli">
+            <h3>Fly High</h3>
+            <p>Enjoy the colourful kite festival.</p>
+        </div>
+
+        <div class="welcome-card">
+            <img class="welcome-photo"
+                 src="https://anchusilks.com/cdn/shop/files/a-vibrant-sankranthi-festival-wallpaper-with-bright-colours-a-traditional-south-indian-village-scene-featuring-colorful-rangoli-muggulu-with-flowers-sugarcane-stalks-tied-together-dec.png?v=1767794832&width=1200"
+                 alt="Harvest festival">
+            <h3>Celebrate Harvest</h3>
+            <p>Celebrate nature and the farmers.</p>
+        </div>
+
+        <div class="welcome-card">
+            <img class="welcome-photo"
+                 src="https://navbharattimes.indiatimes.com/thumb/80250638/pongal-2021-beginning-of-four-day-pongal-festival-prominent-people-celebrated-see-these-photos-80250638.jpg?height=900&imgsize=308703&resizemode=75&width=1200"
+                 alt="Traditional Pongal cooking">
+            <h3>Enjoy Traditions</h3>
+            <p>Discover delicious festival food.</p>
+        </div>
+
+        <div class="welcome-card">
+            <img class="welcome-photo"
+                 src="https://static.wixstatic.com/media/acb93b_3de60e2fedaf4f4e97ae91d41398bba7~mv2.jpg/v1/fill/w_1000%2Ch_545%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/acb93b_3de60e2fedaf4f4e97ae91d41398bba7~mv2.jpg"
+                 alt="Sankranti village celebrations">
+            <h3>Have Fun</h3>
+            <p>Play games and win rewards.</p>
+        </div>
+    </div>
+
+    <div class="welcome-banner">
+        <h2>🎮 Ready for a Festival Adventure?</h2>
+        <p>Play all four games and become the Festival Champion!</p>
+        <button class="primary-btn" onclick="showSection('games')">
+            Start Exploring
+        </button>
+    </div>
+</section>
+
+<!-- GAMES -->
+<section id="games" class="page-section hidden">
+    <div class="section-heading">
+        <span>🎮 PLAY AND WIN</span>
+        <h2>Choose Your Festival Game</h2>
+        <p>Complete challenges, earn points and collect achievements!</p>
+    </div>
+
+    <div class="games-grid">
+        <article class="game-card">
+            <img class="card-art"
+                 src="https://anchusilks.com/cdn/shop/files/a-vibrant-sankranthi-festival-wallpaper-with-bright-colours-a-traditional-south-indian-village-scene-featuring-colorful-rangoli-muggulu-with-flowers-sugarcane-stalks-tied-together-dec.png?v=1767794832&width=1200"
+                 alt="Colourful Sankranti kites">
+            <div class="card-content">
+                <span class="game-tag">GAME 01</span>
+                <h3>Kite Flying Adventure</h3>
+                <p>Collect stars and avoid flying birds.</p>
+                <button onclick="selectGame('kite')">Play Now →</button>
+            </div>
+        </article>
+
+        <article class="game-card">
+            <img class="card-art"
+                 src="https://anchusilks.com/cdn/shop/files/a-vibrant-sankranthi-festival-wallpaper-with-bright-colours-a-traditional-south-indian-village-scene-featuring-colorful-rangoli-muggulu-with-flowers-sugarcane-stalks-tied-together-dec.png?v=1767794832&width=1200"
+                 alt="Sugarcane harvest">
+            <div class="card-content">
+                <span class="game-tag">GAME 02</span>
+                <h3>Sugarcane Collection</h3>
+                <p>Collect sugarcane and avoid obstacles.</p>
+                <button onclick="selectGame('sugarcane')">Play Now →</button>
+            </div>
+        </article>
+
+        <article class="game-card">
+            <img class="card-art"
+                 src="https://navbharattimes.indiatimes.com/thumb/80250638/pongal-2021-beginning-of-four-day-pongal-festival-prominent-people-celebrated-see-these-photos-80250638.jpg?height=900&imgsize=308703&resizemode=75&width=1200"
+                 alt="Traditional Pongal cooking">
+            <div class="card-content">
+                <span class="game-tag">GAME 03</span>
+                <h3>Pongal Cooking</h3>
+                <p>Collect ingredients for delicious Pongal.</p>
+                <button onclick="selectGame('pongal')">Play Now →</button>
+            </div>
+        </article>
+
+        <article class="game-card">
+            <img class="card-art"
+                 src="https://static.wixstatic.com/media/acb93b_3de60e2fedaf4f4e97ae91d41398bba7~mv2.jpg/v1/fill/w_1000%2Ch_545%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/acb93b_3de60e2fedaf4f4e97ae91d41398bba7~mv2.jpg"
+                 alt="Traditional decorated cattle and rangoli">
+            <div class="card-content">
+                <span class="game-tag">GAME 04</span>
+                <h3>Gangireddu Adventure</h3>
+                <p>Collect flowers and avoid obstacles.</p>
+                <button onclick="selectGame('bull')">Play Now →</button>
+            </div>
+        </article>
+    </div>
+
+    <div class="progress-panel">
+        <h3>🏆 Your Festival Progress</h3>
+        <p id="progress">Games completed: 0 / 4</p>
+        <div class="progress-track">
+            <div id="progressBar"></div>
+        </div>
+        <h3 id="totalScore">Total Score: 0</h3>
+        <p id="champion"></p>
+    </div>
+</section>
+
+<!-- GAME SCREEN -->
+<section id="gameScreen" class="page-section hidden">
+    <button class="back-btn" onclick="leaveGame()">← Back to Games</button>
+
+    <div class="game-heading">
+        <span>FESTIVAL CHALLENGE</span>
+        <h2 id="gameTitle">Game</h2>
+        <p id="instructions"></p>
+    </div>
+
+    <div class="player-input">
+        <label for="playerName">Player Name:</label>
+        <input type="text" id="playerName" maxlength="20"
+               placeholder="Enter your name" value="Player">
+    </div>
+
+    <div class="score-board">
+        <div>⭐ Score <strong id="score">0</strong></div>
+        <div>⏱️ Time <strong id="timer">30</strong></div>
+        <div>❤️ Lives <strong id="lives">3</strong></div>
+    </div>
+
+    <canvas id="gameCanvas" width="900" height="450"></canvas>
+
+    <p class="game-hint" id="gameHint">
+        Use your mouse, arrow keys or touch controls.
+    </p>
+
+    <div class="game-controls">
+        <button id="startButton" onclick="startGame()">▶ Start Game</button>
+        <button id="leftButton">⬅ Left</button>
+        <button id="rightButton">Right ➡</button>
+        <button onclick="resetGame()">↻ Restart</button>
+    </div>
+
+    <h3 id="message">Ready to play? Press Start Game!</h3>
+
+    <div id="resultPanel" class="result-panel hidden">
+        <h2 id="resultTitle"></h2>
+        <p id="resultText"></p>
+        <button onclick="resetGame()">Play Again</button>
+        <button onclick="showSection('games')">Other Games</button>
+    </div>
+</section>
+
+<!-- LEADERBOARD -->
+<section id="leaderboard" class="page-section hidden">
+    <div class="section-heading">
+        <span>🏆 TOP PLAYERS</span>
+        <h2>Festival Leaderboard</h2>
+        <p>Celebrate the players with the highest scores!</p>
+    </div>
+
+    <div class="leaderboard-box">
+        <div class="leaderboard-header">
+            <span>Rank</span>
+            <span>Player</span>
+            <span>Game</span>
+            <span>Score</span>
+        </div>
+        <div id="leaderboardList"></div>
+        <p id="emptyLeaderboard" class="empty-message">
+            No scores yet. Play a game to enter the leaderboard!
+        </p>
+    </div>
+
+    <button class="primary-btn" onclick="showSection('games')">
+        Play Games
+    </button>
+</section>
+
+<!-- FESTIVAL INFORMATION -->
+<section id="festival" class="page-section hidden">
+    <div class="section-heading">
+        <span>🌾 OUR CULTURE</span>
+        <h2>About Sankranti</h2>
+        <p>A festival of gratitude, happiness and new beginnings.</p>
+    </div>
+
+    <div class="festival-intro">
+        <img class="festival-main-image"
+             src="https://imgc.ap7am.com/bimg/cr-20251116_9483f316f5852079.png"
+             alt="Happy Sankranti festival illustration">
+        <h2>Happy Makar Sankranti!</h2>
+        <p>
+            Sankranti is a harvest festival celebrated with joy and enthusiasm.
+            Families come together to celebrate the harvest, thank nature and
+            enjoy traditional food, colourful kites and cultural activities.
+        </p>
+    </div>
+
+    <div class="traditions-grid">
+        <div class="tradition-card">
+            <div class="tradition-icon">🔥</div>
+            <h3>Bhogi</h3>
+            <p>Celebrated with traditional festivities and the joy of welcoming new beginnings.</p>
+        </div>
+
+        <div class="tradition-card">
+            <div class="tradition-icon">🌞</div>
+            <h3>Sankranti</h3>
+            <p>A day of harvest celebrations, prayers and family gatherings.</p>
+        </div>
+
+        <div class="tradition-card">
+            <div class="tradition-icon">🐂</div>
+            <h3>Kanuma</h3>
+            <p>A special day to honour cattle and their importance in agriculture.</p>
+        </div>
+
+        <div class="tradition-card">
+            <div class="tradition-icon">🍚</div>
+            <h3>Traditional Food</h3>
+            <p>Enjoy Pongal, sweets, sesame treats and delicious festive dishes.</p>
+        </div>
+    </div>
+
+    <div class="photo-gallery">
+        <h2>📸 Glimpses of Sankranti</h2>
+        <div class="gallery-grid">
+            <img src="https://images.onlymyhealth.com/tamil/2024/01/Pongal-Rangoli-Design-2024-1024x1024.jpg"
+                 alt="Traditional rangoli">
+            <img src="https://navbharattimes.indiatimes.com/thumb/80250638/pongal-2021-beginning-of-four-day-pongal-festival-prominent-people-celebrated-see-these-photos-80250638.jpg?height=900&imgsize=308703&resizemode=75&width=1200"
+                 alt="Pongal celebration">
+            <img src="https://static.wixstatic.com/media/acb93b_3de60e2fedaf4f4e97ae91d41398bba7~mv2.jpg/v1/fill/w_1000%2Ch_545%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/acb93b_3de60e2fedaf4f4e97ae91d41398bba7~mv2.jpg"
+                 alt="Village Sankranti celebration">
+        </div>
+    </div>
+
+    <div class="greeting-card">
+        <h2>🌼 Wishing You a Happy Sankranti! 🌼</h2>
+        <p>May your life be filled with happiness, prosperity and success.</p>
+        <button onclick="shareGreeting()">Share Greeting 💌</button>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <div class="footer-icon">🪁 🌾 ☀️ 🌸</div>
+    <h2>Happy Sankranti!</h2>
+    <p>Made with ❤️ to celebrate our traditions and culture.</p>
+    <p class="copyright">© 2026 Sankranti Utsavam | Festival Adventure</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
